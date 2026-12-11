@@ -1,0 +1,1283 @@
+{
+  "R": [
+    {
+      "name": "Room 1",
+      "lab": false,
+      "id": "R1",
+      "open": true,
+      "cap": 60
+    },
+    {
+      "name": "Room 2",
+      "lab": false,
+      "id": "R2",
+      "open": true,
+      "cap": 55
+    },
+    {
+      "name": "Room 3",
+      "lab": false,
+      "id": "R3",
+      "open": true,
+      "cap": 50
+    },
+    {
+      "name": "Room 4",
+      "lab": false,
+      "id": "R4",
+      "open": true,
+      "cap": 30
+    },
+    {
+      "name": "Room 5",
+      "lab": false,
+      "id": "R5",
+      "open": true,
+      "cap": 60
+    },
+    {
+      "name": "Room 6",
+      "lab": false,
+      "id": "R6",
+      "open": true,
+      "cap": 55
+    },
+    {
+      "name": "Room 7",
+      "lab": false,
+      "id": "R7",
+      "open": true,
+      "cap": 50
+    },
+    {
+      "name": "Room 8",
+      "lab": false,
+      "id": "R8",
+      "open": true,
+      "cap": 30
+    },
+    {
+      "name": "Lab 1",
+      "lab": true,
+      "id": "R9",
+      "open": true,
+      "cap": 50
+    },
+    {
+      "name": "Lab 2",
+      "lab": true,
+      "id": "R10",
+      "open": true,
+      "cap": 50
+    },
+    {
+      "name": "Lab 3",
+      "lab": true,
+      "id": "R11",
+      "open": true,
+      "cap": 50
+    },
+    {
+      "name": "Lab 4",
+      "lab": true,
+      "id": "R12",
+      "open": true,
+      "cap": 50
+    },
+    {
+      "name": "Lab 5",
+      "lab": true,
+      "id": "R13",
+      "open": true,
+      "cap": 50
+    }
+  ],
+  "T": [
+    {
+      "name": "Teacher 1",
+      "part": false,
+      "unavail": "",
+      "id": "T1",
+      "pref": null
+    },
+    {
+      "name": "Teacher 2",
+      "part": false,
+      "unavail": "",
+      "id": "T2",
+      "pref": null
+    },
+    {
+      "name": "Teacher 3",
+      "part": false,
+      "unavail": "Fri1-3",
+      "id": "T3",
+      "pref": null
+    },
+    {
+      "name": "Teacher 4",
+      "part": false,
+      "unavail": "",
+      "id": "T4",
+      "pref": null
+    },
+    {
+      "name": "Teacher 5",
+      "part": false,
+      "unavail": "Thu1-3",
+      "id": "T5",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 6",
+      "part": false,
+      "unavail": "Tue1-3",
+      "id": "T6",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 7",
+      "part": false,
+      "unavail": "Mon5-7",
+      "id": "T7",
+      "pref": null
+    },
+    {
+      "name": "Teacher 8",
+      "part": true,
+      "unavail": "Mon,Tue,Fri5-7",
+      "id": "T8",
+      "pref": null
+    },
+    {
+      "name": "Teacher 9",
+      "part": false,
+      "unavail": "Tue1-3",
+      "id": "T9",
+      "pref": "noearly"
+    },
+    {
+      "name": "Teacher 10",
+      "part": false,
+      "unavail": "Mon5-7",
+      "id": "T10",
+      "pref": "noearly"
+    },
+    {
+      "name": "Teacher 11",
+      "part": false,
+      "unavail": "",
+      "id": "T11",
+      "pref": null
+    },
+    {
+      "name": "Teacher 12",
+      "part": false,
+      "unavail": "Fri5-7",
+      "id": "T12",
+      "pref": null
+    },
+    {
+      "name": "Teacher 13",
+      "part": false,
+      "unavail": "",
+      "id": "T13",
+      "pref": "noearly"
+    },
+    {
+      "name": "Teacher 14",
+      "part": false,
+      "unavail": "",
+      "id": "T14",
+      "pref": "noearly"
+    },
+    {
+      "name": "Teacher 15",
+      "part": false,
+      "unavail": "",
+      "id": "T15",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 16",
+      "part": false,
+      "unavail": "",
+      "id": "T16",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 17",
+      "part": false,
+      "unavail": "Mon1-3",
+      "id": "T17",
+      "pref": null
+    },
+    {
+      "name": "Teacher 18",
+      "part": false,
+      "unavail": "",
+      "id": "T18",
+      "pref": null
+    },
+    {
+      "name": "Teacher 19",
+      "part": false,
+      "unavail": "Tue1-3",
+      "id": "T19",
+      "pref": null
+    },
+    {
+      "name": "Teacher 20",
+      "part": false,
+      "unavail": "",
+      "id": "T20",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 21",
+      "part": false,
+      "unavail": "Thu5-7",
+      "id": "T21",
+      "pref": null
+    },
+    {
+      "name": "Teacher 22",
+      "part": false,
+      "unavail": "",
+      "id": "T22",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 23",
+      "part": false,
+      "unavail": "",
+      "id": "T23",
+      "pref": "noearly"
+    },
+    {
+      "name": "Teacher 24",
+      "part": false,
+      "unavail": "Fri5-7",
+      "id": "T24",
+      "pref": "noearly"
+    },
+    {
+      "name": "Teacher 25",
+      "part": false,
+      "unavail": "",
+      "id": "T25",
+      "pref": null
+    },
+    {
+      "name": "Teacher 26",
+      "part": false,
+      "unavail": "",
+      "id": "T26",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 27",
+      "part": false,
+      "unavail": "",
+      "id": "T27",
+      "pref": null
+    },
+    {
+      "name": "Teacher 28",
+      "part": false,
+      "unavail": "",
+      "id": "T28",
+      "pref": null
+    },
+    {
+      "name": "Teacher 29",
+      "part": false,
+      "unavail": "",
+      "id": "T29",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 30",
+      "part": false,
+      "unavail": "Tue1-3",
+      "id": "T30",
+      "pref": "noearly"
+    },
+    {
+      "name": "Teacher 31",
+      "part": false,
+      "unavail": "Wed1-3",
+      "id": "T31",
+      "pref": null
+    },
+    {
+      "name": "Teacher 32",
+      "part": false,
+      "unavail": "",
+      "id": "T32",
+      "pref": null
+    },
+    {
+      "name": "Teacher 33",
+      "part": false,
+      "unavail": "",
+      "id": "T33",
+      "pref": null
+    },
+    {
+      "name": "Teacher 34",
+      "part": false,
+      "unavail": "",
+      "id": "T34",
+      "pref": "nolate"
+    },
+    {
+      "name": "Teacher 35",
+      "part": false,
+      "unavail": "",
+      "id": "T35",
+      "pref": null
+    }
+  ],
+  "C": [
+    {
+      "ch": 3,
+      "id": "C1",
+      "lab": false,
+      "teacher": "T34",
+      "name": "Course 1",
+      "sec": "S1"
+    },
+    {
+      "ch": 3,
+      "id": "C2",
+      "lab": false,
+      "teacher": "T24",
+      "name": "Course 2",
+      "sec": "S2"
+    },
+    {
+      "ch": 3,
+      "id": "C3",
+      "lab": false,
+      "teacher": "T15",
+      "name": "Course 3",
+      "sec": "S3"
+    },
+    {
+      "ch": 3,
+      "id": "C4",
+      "lab": false,
+      "teacher": "T23",
+      "name": "Course 4",
+      "sec": "S4"
+    },
+    {
+      "ch": 3,
+      "id": "C5",
+      "lab": false,
+      "teacher": "T28",
+      "name": "Course 5",
+      "sec": "S5"
+    },
+    {
+      "ch": 3,
+      "id": "C6",
+      "lab": true,
+      "teacher": "T33",
+      "name": "Lab 6",
+      "sec": "S6"
+    },
+    {
+      "ch": 3,
+      "id": "C7",
+      "lab": true,
+      "teacher": "T12",
+      "name": "Lab 7",
+      "sec": "S7"
+    },
+    {
+      "ch": 3,
+      "id": "C8",
+      "lab": false,
+      "teacher": "T30",
+      "name": "Course 8",
+      "sec": "S8"
+    },
+    {
+      "ch": 2,
+      "id": "C9",
+      "lab": false,
+      "teacher": "T11",
+      "name": "Course 9",
+      "sec": "S9"
+    },
+    {
+      "ch": 2,
+      "id": "C10",
+      "lab": false,
+      "teacher": "T21",
+      "name": "Course 10",
+      "sec": "S10"
+    },
+    {
+      "ch": 3,
+      "id": "C11",
+      "lab": false,
+      "teacher": "T14",
+      "name": "Course 11",
+      "sec": "S11"
+    },
+    {
+      "ch": 3,
+      "id": "C12",
+      "lab": false,
+      "teacher": "T6",
+      "name": "Course 12",
+      "sec": "S12"
+    },
+    {
+      "ch": 3,
+      "id": "C13",
+      "lab": false,
+      "teacher": "T7",
+      "name": "Course 13",
+      "sec": "S13"
+    },
+    {
+      "ch": 2,
+      "id": "C14",
+      "lab": false,
+      "teacher": "T26",
+      "name": "Course 14",
+      "sec": "S14"
+    },
+    {
+      "ch": 2,
+      "id": "C15",
+      "lab": false,
+      "teacher": "T25",
+      "name": "Course 15",
+      "sec": "S15"
+    },
+    {
+      "ch": 3,
+      "id": "C16",
+      "lab": true,
+      "teacher": "T1",
+      "name": "Lab 16",
+      "sec": "S16"
+    },
+    {
+      "ch": 3,
+      "id": "C17",
+      "lab": false,
+      "teacher": "T13",
+      "name": "Course 17",
+      "sec": "S1"
+    },
+    {
+      "ch": 2,
+      "id": "C18",
+      "lab": false,
+      "teacher": "T22",
+      "name": "Course 18",
+      "sec": "S2"
+    },
+    {
+      "ch": 2,
+      "id": "C19",
+      "lab": false,
+      "teacher": "T16",
+      "name": "Course 19",
+      "sec": "S3"
+    },
+    {
+      "ch": 3,
+      "id": "C20",
+      "lab": false,
+      "teacher": "T10",
+      "name": "Course 20",
+      "sec": "S4"
+    },
+    {
+      "ch": 2,
+      "id": "C21",
+      "lab": false,
+      "teacher": "T29",
+      "name": "Course 21",
+      "sec": "S5"
+    },
+    {
+      "ch": 3,
+      "id": "C22",
+      "lab": false,
+      "teacher": "T17",
+      "name": "Course 22",
+      "sec": "S6"
+    },
+    {
+      "ch": 3,
+      "id": "C23",
+      "lab": false,
+      "teacher": "T8",
+      "name": "Course 23",
+      "sec": "S7"
+    },
+    {
+      "ch": 3,
+      "id": "C24",
+      "lab": false,
+      "teacher": "T18",
+      "name": "Course 24",
+      "sec": "S8"
+    },
+    {
+      "ch": 3,
+      "id": "C25",
+      "lab": false,
+      "teacher": "T4",
+      "name": "Course 25",
+      "sec": "S9"
+    },
+    {
+      "ch": 2,
+      "id": "C26",
+      "lab": false,
+      "teacher": "T3",
+      "name": "Course 26",
+      "sec": "S10"
+    },
+    {
+      "ch": 3,
+      "id": "C27",
+      "lab": false,
+      "teacher": "T27",
+      "name": "Course 27",
+      "sec": "S11"
+    },
+    {
+      "ch": 3,
+      "id": "C28",
+      "lab": false,
+      "teacher": "T5",
+      "name": "Course 28",
+      "sec": "S12"
+    },
+    {
+      "ch": 3,
+      "id": "C29",
+      "lab": false,
+      "teacher": "T2",
+      "name": "Course 29",
+      "sec": "S13"
+    },
+    {
+      "ch": 2,
+      "id": "C30",
+      "lab": false,
+      "teacher": "T20",
+      "name": "Course 30",
+      "sec": "S14"
+    },
+    {
+      "ch": 2,
+      "id": "C31",
+      "lab": false,
+      "teacher": "T35",
+      "name": "Course 31",
+      "sec": "S15"
+    },
+    {
+      "ch": 3,
+      "id": "C32",
+      "lab": false,
+      "teacher": "T32",
+      "name": "Course 32",
+      "sec": "S16"
+    },
+    {
+      "ch": 3,
+      "id": "C33",
+      "lab": false,
+      "teacher": "T19",
+      "name": "Course 33",
+      "sec": "S1"
+    },
+    {
+      "ch": 3,
+      "id": "C34",
+      "lab": false,
+      "teacher": "T31",
+      "name": "Course 34",
+      "sec": "S2"
+    },
+    {
+      "ch": 3,
+      "id": "C35",
+      "lab": true,
+      "teacher": "T9",
+      "name": "Lab 35",
+      "sec": "S3"
+    },
+    {
+      "ch": 3,
+      "id": "C36",
+      "lab": false,
+      "teacher": "T25",
+      "name": "Course 36",
+      "sec": "S4"
+    },
+    {
+      "ch": 3,
+      "id": "C37",
+      "lab": true,
+      "teacher": "T26",
+      "name": "Lab 37",
+      "sec": "S5"
+    },
+    {
+      "ch": 3,
+      "id": "C38",
+      "lab": false,
+      "teacher": "T20",
+      "name": "Course 38",
+      "sec": "S6"
+    },
+    {
+      "ch": 3,
+      "id": "C39",
+      "lab": false,
+      "teacher": "T35",
+      "name": "Course 39",
+      "sec": "S7"
+    },
+    {
+      "ch": 3,
+      "id": "C40",
+      "lab": false,
+      "teacher": "T11",
+      "name": "Course 40",
+      "sec": "S8"
+    },
+    {
+      "ch": 3,
+      "id": "C41",
+      "lab": false,
+      "teacher": "T16",
+      "name": "Course 41",
+      "sec": "S9"
+    },
+    {
+      "ch": 3,
+      "id": "C42",
+      "lab": false,
+      "teacher": "T3",
+      "name": "Course 42",
+      "sec": "S10"
+    },
+    {
+      "ch": 3,
+      "id": "C43",
+      "lab": true,
+      "teacher": "T22",
+      "name": "Lab 43",
+      "sec": "S11"
+    },
+    {
+      "ch": 2,
+      "id": "C44",
+      "lab": false,
+      "teacher": "T29",
+      "name": "Course 44",
+      "sec": "S12"
+    },
+    {
+      "ch": 2,
+      "id": "C45",
+      "lab": false,
+      "teacher": "T21",
+      "name": "Course 45",
+      "sec": "S13"
+    },
+    {
+      "ch": 3,
+      "id": "C46",
+      "lab": false,
+      "teacher": "T15",
+      "name": "Course 46",
+      "sec": "S14"
+    },
+    {
+      "ch": 3,
+      "id": "C47",
+      "lab": false,
+      "teacher": "T1",
+      "name": "Course 47",
+      "sec": "S15"
+    },
+    {
+      "ch": 3,
+      "id": "C48",
+      "lab": false,
+      "teacher": "T34",
+      "name": "Course 48",
+      "sec": "S16"
+    },
+    {
+      "ch": 3,
+      "id": "C49",
+      "lab": true,
+      "teacher": "T9",
+      "name": "Lab 49",
+      "sec": "S1"
+    },
+    {
+      "ch": 3,
+      "id": "C50",
+      "lab": true,
+      "teacher": "T2",
+      "name": "Lab 50",
+      "sec": "S2"
+    },
+    {
+      "ch": 3,
+      "id": "C51",
+      "lab": true,
+      "teacher": "T23",
+      "name": "Lab 51",
+      "sec": "S3"
+    },
+    {
+      "ch": 3,
+      "id": "C52",
+      "lab": true,
+      "teacher": "T13",
+      "name": "Lab 52",
+      "sec": "S4"
+    },
+    {
+      "ch": 3,
+      "id": "C53",
+      "lab": false,
+      "teacher": "T6",
+      "name": "Course 53",
+      "sec": "S5"
+    },
+    {
+      "ch": 3,
+      "id": "C54",
+      "lab": false,
+      "teacher": "T5",
+      "name": "Course 54",
+      "sec": "S6"
+    },
+    {
+      "ch": 2,
+      "id": "C55",
+      "lab": false,
+      "teacher": "T33",
+      "name": "Course 55",
+      "sec": "S7"
+    },
+    {
+      "ch": 3,
+      "id": "C56",
+      "lab": false,
+      "teacher": "T28",
+      "name": "Course 56",
+      "sec": "S8"
+    },
+    {
+      "ch": 3,
+      "id": "C57",
+      "lab": false,
+      "teacher": "T31",
+      "name": "Course 57",
+      "sec": "S9"
+    },
+    {
+      "ch": 2,
+      "id": "C58",
+      "lab": false,
+      "teacher": "T7",
+      "name": "Course 58",
+      "sec": "S10"
+    },
+    {
+      "ch": 3,
+      "id": "C59",
+      "lab": false,
+      "teacher": "T14",
+      "name": "Course 59",
+      "sec": "S11"
+    },
+    {
+      "ch": 3,
+      "id": "C60",
+      "lab": false,
+      "teacher": "T30",
+      "name": "Course 60",
+      "sec": "S12"
+    },
+    {
+      "ch": 2,
+      "id": "C61",
+      "lab": false,
+      "teacher": "T12",
+      "name": "Course 61",
+      "sec": "S13"
+    },
+    {
+      "ch": 3,
+      "id": "C62",
+      "lab": true,
+      "teacher": "T27",
+      "name": "Lab 62",
+      "sec": "S14"
+    },
+    {
+      "ch": 3,
+      "id": "C63",
+      "lab": true,
+      "teacher": "T8",
+      "name": "Lab 63",
+      "sec": "S15"
+    },
+    {
+      "ch": 3,
+      "id": "C64",
+      "lab": false,
+      "teacher": "T24",
+      "name": "Course 64",
+      "sec": "S16"
+    },
+    {
+      "ch": 3,
+      "id": "C65",
+      "lab": false,
+      "teacher": "T4",
+      "name": "Course 65",
+      "sec": "S1"
+    },
+    {
+      "ch": 3,
+      "id": "C66",
+      "lab": false,
+      "teacher": "T32",
+      "name": "Course 66",
+      "sec": "S2"
+    },
+    {
+      "ch": 3,
+      "id": "C67",
+      "lab": false,
+      "teacher": "T18",
+      "name": "Course 67",
+      "sec": "S3"
+    },
+    {
+      "ch": 3,
+      "id": "C68",
+      "lab": true,
+      "teacher": "T17",
+      "name": "Lab 68",
+      "sec": "S4"
+    },
+    {
+      "ch": 2,
+      "id": "C69",
+      "lab": false,
+      "teacher": "T10",
+      "name": "Course 69",
+      "sec": "S5"
+    },
+    {
+      "ch": 3,
+      "id": "C70",
+      "lab": false,
+      "teacher": "T19",
+      "name": "Course 70",
+      "sec": "S6"
+    },
+    {
+      "ch": 3,
+      "id": "C71",
+      "lab": false,
+      "teacher": "T21",
+      "name": "Course 71",
+      "sec": "S7"
+    },
+    {
+      "ch": 3,
+      "id": "C72",
+      "lab": true,
+      "teacher": "T29",
+      "name": "Lab 72",
+      "sec": "S8"
+    },
+    {
+      "ch": 3,
+      "id": "C73",
+      "lab": false,
+      "teacher": "T3",
+      "name": "Course 73",
+      "sec": "S9"
+    },
+    {
+      "ch": 3,
+      "id": "C74",
+      "lab": false,
+      "teacher": "T12",
+      "name": "Course 74",
+      "sec": "S10"
+    },
+    {
+      "ch": 2,
+      "id": "C75",
+      "lab": false,
+      "teacher": "T35",
+      "name": "Course 75",
+      "sec": "S11"
+    },
+    {
+      "ch": 3,
+      "id": "C76",
+      "lab": false,
+      "teacher": "T10",
+      "name": "Course 76",
+      "sec": "S12"
+    },
+    {
+      "ch": 3,
+      "id": "C77",
+      "lab": true,
+      "teacher": "T25",
+      "name": "Lab 77",
+      "sec": "S13"
+    },
+    {
+      "ch": 3,
+      "id": "C78",
+      "lab": false,
+      "teacher": "T20",
+      "name": "Course 78",
+      "sec": "S14"
+    },
+    {
+      "ch": 3,
+      "id": "C79",
+      "lab": false,
+      "teacher": "T7",
+      "name": "Course 79",
+      "sec": "S15"
+    },
+    {
+      "ch": 3,
+      "id": "C80",
+      "lab": false,
+      "teacher": "T33",
+      "name": "Course 80",
+      "sec": "S16"
+    },
+    {
+      "ch": 3,
+      "id": "C81",
+      "lab": false,
+      "teacher": "T22",
+      "name": "Course 81",
+      "sec": "S1"
+    },
+    {
+      "ch": 3,
+      "id": "C82",
+      "lab": false,
+      "teacher": "T26",
+      "name": "Course 82",
+      "sec": "S2"
+    },
+    {
+      "ch": 3,
+      "id": "C83",
+      "lab": true,
+      "teacher": "T11",
+      "name": "Lab 83",
+      "sec": "S3"
+    },
+    {
+      "ch": 3,
+      "id": "C84",
+      "lab": true,
+      "teacher": "T16",
+      "name": "Lab 84",
+      "sec": "S4"
+    },
+    {
+      "ch": 3,
+      "id": "C85",
+      "lab": false,
+      "teacher": "T14",
+      "name": "Course 85",
+      "sec": "S5"
+    },
+    {
+      "ch": 3,
+      "id": "C86",
+      "lab": false,
+      "teacher": "T4",
+      "name": "Course 86",
+      "sec": "S6"
+    },
+    {
+      "ch": 3,
+      "id": "C87",
+      "lab": true,
+      "teacher": "T34",
+      "name": "Lab 87",
+      "sec": "S7"
+    },
+    {
+      "ch": 3,
+      "id": "C88",
+      "lab": false,
+      "teacher": "T2",
+      "name": "Course 88",
+      "sec": "S8"
+    },
+    {
+      "ch": 2,
+      "id": "C89",
+      "lab": false,
+      "teacher": "T27",
+      "name": "Course 89",
+      "sec": "S9"
+    },
+    {
+      "ch": 3,
+      "id": "C90",
+      "lab": false,
+      "teacher": "T9",
+      "name": "Course 90",
+      "sec": "S10"
+    },
+    {
+      "ch": 3,
+      "id": "C91",
+      "lab": false,
+      "teacher": "T32",
+      "name": "Course 91",
+      "sec": "S11"
+    },
+    {
+      "ch": 2,
+      "id": "C92",
+      "lab": false,
+      "teacher": "T8",
+      "name": "Course 92",
+      "sec": "S12"
+    },
+    {
+      "ch": 3,
+      "id": "C93",
+      "lab": true,
+      "teacher": "T30",
+      "name": "Lab 93",
+      "sec": "S13"
+    },
+    {
+      "ch": 3,
+      "id": "C94",
+      "lab": false,
+      "teacher": "T28",
+      "name": "Course 94",
+      "sec": "S14"
+    },
+    {
+      "ch": 3,
+      "id": "C95",
+      "lab": false,
+      "teacher": "T13",
+      "name": "Course 95",
+      "sec": "S15"
+    },
+    {
+      "ch": 3,
+      "id": "C96",
+      "lab": false,
+      "teacher": "T19",
+      "name": "Course 96",
+      "sec": "S16"
+    },
+    {
+      "ch": 3,
+      "id": "C97",
+      "lab": false,
+      "teacher": "T31",
+      "name": "Course 97",
+      "sec": "S1"
+    },
+    {
+      "ch": 3,
+      "id": "C98",
+      "lab": true,
+      "teacher": "T1",
+      "name": "Lab 98",
+      "sec": "S2"
+    },
+    {
+      "ch": 2,
+      "id": "C99",
+      "lab": false,
+      "teacher": "T23",
+      "name": "Course 99",
+      "sec": "S3"
+    },
+    {
+      "ch": 3,
+      "id": "C100",
+      "lab": false,
+      "teacher": "T15",
+      "name": "Course 100",
+      "sec": "S4"
+    },
+    {
+      "ch": 2,
+      "id": "C101",
+      "lab": false,
+      "teacher": "T5",
+      "name": "Course 101",
+      "sec": "S5"
+    }
+  ],
+  "semester": "Illustrative",
+  "S": [
+    {
+      "name": "Section 1",
+      "id": "S1",
+      "size": 25
+    },
+    {
+      "name": "Section 2",
+      "id": "S2",
+      "size": 50
+    },
+    {
+      "name": "Section 3",
+      "id": "S3",
+      "size": 25
+    },
+    {
+      "name": "Section 4",
+      "id": "S4",
+      "size": 50
+    },
+    {
+      "name": "Section 5",
+      "id": "S5",
+      "size": 25
+    },
+    {
+      "name": "Section 6",
+      "id": "S6",
+      "size": 50
+    },
+    {
+      "name": "Section 7",
+      "id": "S7",
+      "size": 25
+    },
+    {
+      "name": "Section 8",
+      "id": "S8",
+      "size": 50
+    },
+    {
+      "name": "Section 9",
+      "id": "S9",
+      "size": 25
+    },
+    {
+      "name": "Section 10",
+      "id": "S10",
+      "size": 50
+    },
+    {
+      "name": "Section 11",
+      "id": "S11",
+      "size": 25
+    },
+    {
+      "name": "Section 12",
+      "id": "S12",
+      "size": 50
+    },
+    {
+      "name": "Section 13",
+      "id": "S13",
+      "size": 25
+    },
+    {
+      "name": "Section 14",
+      "id": "S14",
+      "size": 50
+    },
+    {
+      "name": "Section 15",
+      "id": "S15",
+      "size": 25
+    },
+    {
+      "name": "Section 16",
+      "id": "S16",
+      "size": 50
+    }
+  ],
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "slots": [
+    {
+      "start": "08:30",
+      "end": "09:30",
+      "period": 1
+    },
+    {
+      "start": "09:30",
+      "end": "10:30",
+      "period": 2
+    },
+    {
+      "start": "10:30",
+      "end": "11:30",
+      "period": 3
+    },
+    {
+      "start": "11:30",
+      "end": "12:30",
+      "period": 4
+    },
+    {
+      "start": "12:30",
+      "end": "13:30",
+      "period": 5
+    },
+    {
+      "start": "13:30",
+      "end": "14:30",
+      "period": 6
+    },
+    {
+      "start": "14:30",
+      "end": "15:30",
+      "period": 7
+    }
+  ],
+  "source": "Synthetic teaching dataset generated for this assignment; not official Bahria University records",
+  "start": "08:30",
+  "n": 7,
+  "fb": "13:30"
+}
